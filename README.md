@@ -37,4 +37,4 @@ These meshes were then combined in a **URDF (Unified Robot Description Format)**
 If everything is set up correctly, the Xarm7 model will appear in RViz with all its links and joints loaded.
 
 Final Result:
-![alt text](image.png)
+![alt text](ufactory-xarm7/final_result/1.png)
